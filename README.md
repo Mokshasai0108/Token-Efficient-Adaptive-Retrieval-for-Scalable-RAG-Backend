@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # TEAR Backend - Token-Efficient Adaptive Retrieval for Scalable RAG
 
 ## Overview
