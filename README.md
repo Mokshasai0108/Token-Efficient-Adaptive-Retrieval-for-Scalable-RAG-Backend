@@ -1,7 +1,11 @@
+<<<<<<< HEAD
 # TEAR Backend - Token-Efficient Adaptive Retrieval for Scalable RAG
 
 ## Overview
 This is the backend for the **TEAR (Token-Efficient Adaptive Retrieval)** system. TEAR is a state-of-the-art RAG (Retrieval-Augmented Generation) pipeline designed for scalability and efficiency. It optimizes token usage by adaptively selecting the most relevant context based on query complexity.
+
+**Frontend Repository**: [Token-Efficient-Adaptive-Retrieval-for-Scalable-RAG-Frontend](https://github.com/Mokshasai0108/Token-Efficient-Adaptive-Retrieval-for-Scalable-RAG-Frontend)
+
 
 ## Key Features
 - **Adaptive Retrieval**: Dynamically adjusts retrieval parameters (like `k`) based on query complexity.
@@ -75,3 +79,7 @@ The API will be available at `http://localhost:8000`. You can access the Swagger
 
 ## License
 MIT License
+=======
+# Token-Efficient-Adaptive-Retrieval-for-Scalable-RAG-Backend
+TEAR is a novel Retrieval-Augmented Generation (RAG) framework designed to maximize answer quality while minimizing token usage and latency. Unlike traditional RAG systems that retrieve a fixed number of documents, TEAR dynamically adapts retrieval, filtering, and context construction based on query complexity.
+>>>>>>> 10ed74cafd44c9b7471206d8443cd953fb0868db
