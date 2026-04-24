@@ -77,9 +77,4 @@ The API will be available at `http://localhost:8000`. You can access the Swagger
 - `data/`: Local storage for datasets and indices (git-ignored).
 - `results/`: Evaluation results and statistics.
 
-## License
-MIT License
-=======
-# Token-Efficient-Adaptive-Retrieval-for-Scalable-RAG-Backend
-TEAR is a novel Retrieval-Augmented Generation (RAG) framework designed to maximize answer quality while minimizing token usage and latency. Unlike traditional RAG systems that retrieve a fixed number of documents, TEAR dynamically adapts retrieval, filtering, and context construction based on query complexity.
->>>>>>> 10ed74cafd44c9b7471206d8443cd953fb0868db
+
