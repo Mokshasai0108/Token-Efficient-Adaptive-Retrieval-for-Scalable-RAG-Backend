@@ -1,0 +1,14 @@
+__pycache__/
+venv/
+.env
+*.log
+*.bin
+*.pkl
+data/
+results/
+offload_cache/
+scratch/
+brain/
+eval_log.txt
+results_tear.json
+results_tear_samples.json
